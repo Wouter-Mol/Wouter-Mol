@@ -1,18 +1,24 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7AA2F7&height=200&section=header&text=Hey,%20I'm%20Wouter%20👋&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%" alt="Profile Banner" />
+<!-- Animated Profile Banner -->
+<img src="./banner.svg" width="100%" alt="Hey, I'm Wouter" />
 
 <br>
 
+<!-- Profile Views -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Wouter-Mol&color=7AA2F7&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 </p>
 
+<!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=450&lines=Web+Developer;Learning+Vue.js;Always+Learning+Something+New" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Web+Developer;Learning+Vue.js;Turning+Ideas+Into+Code;Always+Learning+Something+New" alt="Typing SVG" />
 </a>
 
 <br><br>
+
+### 👨‍💻 About Me
 
 I'm a web developer who enjoys building websites and learning new technologies.
 
@@ -62,13 +68,27 @@ Currently working on a project using **Vue.js**.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Wouter-Mol&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Wouter-Mol&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
 </p>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wouter-Mol&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
+<!-- Contribution Streak -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Wouter-Mol&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
 <br>
+
+---
+
+### 📈 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Wouter-Mol&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+
+<br><br>
 
 ---
 
@@ -78,6 +98,13 @@ Currently working on a project using **Vue.js**.
   <img src="https://img.shields.io/badge/Email-7AA2F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
+<a href="https://github.com/Wouter-Mol">
+  <img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
 <br><br>
+
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7AA2F7&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=20&fontColor=ffffff&animation=fadeIn&fontAlignY=75" width="100%" alt="Footer" />
 
 </div>
