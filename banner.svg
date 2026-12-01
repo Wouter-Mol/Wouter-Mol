@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="200" viewBox="0 0 850 200">
+  <title>Hey, I'm Wouter — Developer, Creator, Explorer</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#111827"/><stop offset=".5" stop-color="#1a2340"><animate attributeName="stop-color" values="#1a2340;#293d68;#1a2340" dur="9s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#3b5289"><animate attributeName="stop-color" values="#3b5289;#25365b;#3b5289" dur="9s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#7aa2f7" stroke-opacity=".09"/></pattern>
+    <clipPath id="clip"><rect width="850" height="200" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="850" height="200" fill="url(#bg)"/>
+    <rect width="850" height="200" fill="url(#grid)"/>
+    <circle cx="780" cy="0" r="130" fill="#7aa2f7" opacity=".06"/>
+    <circle cx="60" cy="200" r="110" fill="#7aa2f7" opacity=".04"/>
+    <path d="M0 180 Q210 140 425 178 T850 169 V200 H0Z" fill="#7aa2f7" opacity=".13"><animate attributeName="d" values="M0 180 Q210 140 425 178 T850 169 V200 H0Z;M0 169 Q210 185 425 158 T850 180 V200 H0Z;M0 180 Q210 140 425 178 T850 169 V200 H0Z" dur="8s" repeatCount="indefinite"/></path>
+    <path d="M0 190 Q210 165 425 187 T850 180 V200 H0Z" fill="#7aa2f7" opacity=".19"><animate attributeName="d" values="M0 190 Q210 165 425 187 T850 180 V200 H0Z;M0 180 Q210 190 425 175 T850 190 V200 H0Z;M0 190 Q210 165 425 187 T850 180 V200 H0Z" dur="6s" repeatCount="indefinite"/></path>
+    <g><animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+      <text x="400" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" font-weight="bold" fill="#fff">Hey, I'm Wouter</text>
+      <g transform="translate(600 92)"><g><text x="0" y="0" font-size="39">👋</text><animateTransform attributeName="transform" type="rotate" values="0 20 -8;18 20 -8;-10 20 -8;18 20 -8;0 20 -8;0 20 -8" keyTimes="0;.08;.16;.24;.32;1" dur="4s" repeatCount="indefinite"/></g></g>
+      <text x="425" y="129" text-anchor="middle" font-family="monospace" font-size="16" letter-spacing="2" fill="#a9bfff">// DEVELOPER • CREATOR • EXPLORER</text>
+      <rect x="625" y="115" width="8" height="17" rx="1" fill="#7aa2f7"><animate attributeName="opacity" values="1;0;1" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+</svg>
